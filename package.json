@@ -2,6 +2,10 @@
   "name": "jest-unit-testing",
   "version": "1.0.0",
   "description": "",
+  "repository": { 
+    "type": "git",
+    "url": "https://github.com/evilmeowie/csc-307-unit_tests" 
+  },
   "license": "ISC",
   "author": "",
   "main": "module.js",
